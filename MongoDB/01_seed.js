@@ -236,7 +236,7 @@ lib.createCollection("reviews", {
 });
 
 
-// 5. Create the title catalogue
+// 5. Create books
 
 
 const titles = [
