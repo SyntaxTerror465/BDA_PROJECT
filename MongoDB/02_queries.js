@@ -256,15 +256,6 @@ q4.forEach((member) => printjson(member));
 
 
 
-// Q5. SEARCH AND RANK REVIEWS BY TEXT RELEVANCE
-// ============================================================
-
-// Uses the text index created in 01_seed.js.
-// $text       -> searches for the exact phrase "beautiful prose"
-// $meta       -> retrieves the relevance score
-// $sort       -> ranks the most relevant reviews first
-// $limit      -> returns the first 10 results
-
 print("\n========== Q5. FULL-TEXT REVIEW SEARCH ==========");
 
 const q5 = lib.reviews.find(
